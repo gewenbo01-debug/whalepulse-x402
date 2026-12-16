@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/whalepulse-x402",
+  "description": "Zero-key Polymarket smart-money PnL leaderboard, whale position dossier & copy-trade consensus MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/whalepulse-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whalepulse.psyverse.fun/mcp"
+    }
+  ]
+}

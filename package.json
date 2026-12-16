@@ -1,0 +1,26 @@
+{
+  "name": "whalepulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key Polymarket smart-money PnL leaderboard, whale open/closed position dossier, and multi-wallet copy-trade consensus radar for AI agents via x402 Base USDC & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "whalepulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "polymarket",
+    "prediction-market",
+    "smart-money",
+    "whale-tracker",
+    "copy-trading",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}
