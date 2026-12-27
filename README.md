@@ -1,5 +1,7 @@
 # WhalePulse x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-whalepulse-x402-237e8f3f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-whalepulse-x402-237e8f3f)
+
 Zero-API-key **Polymarket Smart-Money PnL Leaderboard, Whale Position Dossier & Copy-Trade Consensus** API and MCP server (`https://whalepulse.psyverse.fun`).
 
 ## Paid x402 Endpoints (Base USDC · `eip155:8453`)
